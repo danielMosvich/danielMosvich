@@ -12,7 +12,7 @@
 </p>
 
 - 🔭 I’m a Front End developer [danielmosvich](https://danielmosvich.dev/)
-- 🌱 I’m currently learning [Angular](https://angular.dev/)
+- 🌱 I’m currently learning [Swift](https://swift.dev/)
 - :heart: I love work with [Typescript](https://www.gnu.org/software/emacs/),  [Astro](https://clojure.org/) and [React]()
 - 💬 Ask me about front-end & UX design.
 <h2>Skills ✨</h2>
