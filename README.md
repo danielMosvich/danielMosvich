@@ -18,7 +18,7 @@
 <h2>Skills ✨</h2>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,astro,react,next,nodejs,express,supabase,tailwind,swift,java,sql,gdscript,godot,mongodb&perline=13](https://skillicons.dev/icons?i=ts,astro,react,next,nodejs,express,supabase,tailwind,swift,java,mysql,postgresql,firebase,vercel,godot,mongodb&perline=13" />
+    <img src="https://skillicons.dev/icons?i=ts,astro,react,next,nodejs,express,supabase,tailwind,swift,java,mysql,postgresql,firebase,vercel,godot,mongodb&perline=13" />
   </a>
 </p>
 <h2>
@@ -33,4 +33,3 @@
 <img  src="https://github-readme-stats.vercel.app/api/top-langs?username=danielMosvich&show_icons=true&locale=en&layout=compact&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40"  width="375"  alt="0xabdulkhalid"/>
 <img  src="![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=danielmosvich&show_icons=true&theme=dracula)"  width="375"  alt="0xabdulkhalid"/>
 -->
-
