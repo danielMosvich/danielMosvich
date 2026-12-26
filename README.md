@@ -1,6 +1,6 @@
 <h1>Hello there🖐️I'm Daniel Mosvich</h1>
 <p  align='left'>
-<a  href="mailto:mrdaniraymay@gmail.com"  target="_blank">
+<a  href="mailto:daniel.mosvich@gmail.com"  target="_blank">
 <img  src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 <a  href="https://www.linkedin.com/in/jose-daniel-reyes-mosvich-53247a238/"  target="_blank">
@@ -18,7 +18,7 @@
 <h2>Skills ✨</h2>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,astro,react,next,nodejs,express,supabase,tailwind,swift,java,svelte,mysql,postgresql,firebase,vercel,godot,mongodb&perline=13" />
+    <img src="https://skillicons.dev/icons?i=ts,astro,react,next,nodejs,express,supabase,tailwind,swift,java,svelte,mysql,php,postgresql,firebase,vercel,godot,mongodb&perline=13" />
   </a>
 </p>
 <h2>
